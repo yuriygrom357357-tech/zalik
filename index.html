@@ -7,6 +7,9 @@
 <meta name="description" content="ЗАЛІК — тестування курсантів: інструктор створює тест, курсанти складають його за QR-кодом або посиланням.">
 <meta name="theme-color" content="#10130D">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 408 408%22%3E%3Cdefs%3E%3CclipPath id=%22c%22%3E%3Ccircle cx=%22204%22 cy=%22204%22 r=%22204%22/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path=%22url%28%23c%29%22%3E%3Crect width=%22408%22 height=%22204%22 fill=%22%232F7FE0%22/%3E%3Crect y=%22204%22 width=%22408%22 height=%22204%22 fill=%22%23FFD500%22/%3E%3C/g%3E%3Ccircle cx=%22204%22 cy=%22204%22 r=%22180.5%22 fill=%22%2310130D%22/%3E%3Ccircle cx=%22204%22 cy=%22204%22 r=%22164.2%22 fill=%22%231B2116%22/%3E%3Csvg x=%22131.8%22 y=%2263.2%22 width=%22144.4%22 height=%22281.5%22 viewBox=%2212 9 76 148%22 fill=%22%23ECE7D6%22%3E%3Cpath d=%22M29.5 21.5 Q50 11 70.5 21.5 Q71 24 68.5 25.5 L64.5 30 L35.5 30 L31.5 25.5 Q29 24 29.5 21.5 Z%22/%3E%3Cpath d=%22M36 30.8 L64 30.8 L64 34.2 L36 34.2 Z%22/%3E%3Cpath d=%22M35 35 L65 35 Q64.5 38.5 58 40 Q50 41.2 42 40 Q35.5 38.5 35 35 Z%22/%3E%3Cpath d=%22M42 41.2 Q50 42.4 58 41.2 L57.6 43 Q56 48 50 49 Q44 48 42.4 43 Z%22/%3E%3Cpath d=%22M44.5 46 L55.5 46 L57 53 L43 53 Z%22/%3E%3Cpath d=%22M43 52 L57 52 Q66 53 71 56 Q73 58 72.5 63 L68 84 L65 97 L35 97 L32 84 L27.5 63 Q27 58 29 56 Q34 53 43 52 Z%22/%3E%3Cpath d=%22M72 55.5 Q79 57 80.2 62 L81 101 Q81 106 77.3 106 Q73.8 106 73.8 101 L73.6 67 Z%22/%3E%3Cpath d=%22M30 59.5 L17 65.5 L32.2 39.6%22 fill=%22none%22 stroke=%22%23ECE7D6%22 stroke-width=%227.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M29.2 41.2 L33.2 34.6 Q34.6 33 36.2 34.2 Q37.4 35.4 36.4 37 L33 43 Z%22/%3E%3Cpath d=%22M35 96 L65 96 L65.6 104 L63.2 148 L66 150.5 Q67.2 155 63 155 L51.6 155 L51.2 150 L50.7 113 Q50 109.5 49.3 113 L48.8 150 L48.4 155 L37 155 Q32.8 155 34 150.5 L36.8 148 L34.4 104 Z%22/%3E%3Cg fill=%22none%22 stroke=%22%231B2116%22 stroke-linecap=%22round%22%3E%3Ccircle cx=%2250%22 cy=%2223.6%22 r=%222.2%22 stroke-width=%221.3%22/%3E%3Cpath d=%22M50 56 L50 96%22 stroke-width=%221.2%22/%3E%3Cpath d=%22M35.6 92.5 L64.4 92.5%22 stroke-width=%221.8%22/%3E%3Cpath d=%22M39 64 L46 63.5 M54 63.5 L61 64%22 stroke-width=%221.2%22/%3E%3C/g%3E%3C/svg%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="ЗАЛІК">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <style>
 @font-face{font-family:"Dela Gothic One";font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}
@@ -157,6 +160,14 @@ td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
 .qtext{font-size:1.18rem;font-weight:600;line-height:1.35}
 .score{font-family:var(--display);font-size:4.2rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
 
+/* ярлик */
+.steps{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:6px}
+.steps li::marker{color:var(--brass);font-weight:700}
+.short{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between}
+.inst details{border-top:1px solid var(--line);padding-top:12px}
+.inst summary{cursor:pointer;font-weight:600;color:var(--brass);min-height:32px}
+.inst details>*+*{margin-top:10px}
+
 footer{border-top:1px solid var(--line);background:#0B0D09;color:var(--muted);font-size:.82rem}
 footer .wrap{padding-block:14px;display:flex;flex-direction:column;gap:2px}
 footer b{color:var(--fg);font-weight:600}
@@ -179,6 +190,7 @@ footer b{color:var(--fg);font-weight:600}
     <span><b>ЗАЛІК</b><small>158 навчальний центр</small></span>
   </a>
   <span class="grow"></span>
+  <a class="btn sm" id="hInst" href="#yarlyk" hidden><span aria-hidden="true">⤓</span> Ярлик</a>
   <span id="who" class="row small"></span>
 </div></header>
 <div class="demo" id="demobar"><div class="wrap">Демо-режим: тести й результати зберігаються лише в цьому браузері. Після підключення сервера курсанти складатимуть залік зі своїх телефонів.</div></div>
@@ -2638,8 +2650,10 @@ function render(){
   w.innerHTML=D.session&&D.acct&&r!=="t"?`<span class="muted">${esc(D.acct.rank?D.acct.rank+" ":"")}${esc(D.acct.name)}</span><button class="sm ghost" data-act="logout">Вийти</button>`:"";
   window.scrollTo(0,0);
   $("#demobar").hidden=CLOUD||r==="t";
+  $("#hInst").hidden=r==="t"||r==="edit"||r==="yarlyk"||standalone();
   if(!((r==="run"||r==="res")&&arg===subCode))unwatch();
   if(r==="t")return vCadet((arg||"").toUpperCase());
+  if(r==="yarlyk")return vInst();
   if(CLOUD&&!authReady)return app.innerHTML=loading();
   const priv={cab:vCab,edit:vEdit,run:vRun,res:vRes,stats:vStats,lib:vLib,share:vShare};
   if(priv[r]){if(!(D.session&&D.acct))return go("login");return priv[r](arg)}
@@ -2668,7 +2682,9 @@ function vHome(){
       <a class="btn primary big" href="#${D.session&&D.acct?"cab":"login"}">${D.session&&D.acct?"Відкрити кабінет":"Увійти до кабінету"}</a>
       ${D.acct&&(!CLOUD||D.session)?"":`<a class="btn" href="#login-new">Створити обліковий запис</a>`}
     </div>
-  </div></div>`;
+  </div>
+  ${standalone()?"":`<div class="panel short"><div><h2>Ярлик на робочий стіл</h2><p class="muted">Відкривайте «ЗАЛІК» одним натисканням, без пошуку посилання.</p></div><a class="btn big" id="homeInst" href="#yarlyk"><span aria-hidden="true">⤓</span> Скачати ярлик</a></div>`}
+  </div>`;
   $("#fCode").onsubmit=async e=>{e.preventDefault();const c=$("#code").value.trim().toUpperCase();const m=$("#codeErr");let t=null;
     try{t=await fetchTest(c)}catch(x){m.hidden=false;m.textContent="Немає зв'язку з сервером. Перевірте інтернет і спробуйте ще раз.";return}
     if(t)go("t-"+c);else{m.hidden=false;m.textContent="Тесту з кодом «"+c+"» не знайдено. Перевірте код або скануйте QR-код ще раз."}};
@@ -2981,8 +2997,74 @@ function vShare(){
   <div class="hero"><div class="qrbox">${qrSvg(url)}<span class="code" style="font-size:1.6rem">ЗАЛІК</span></div>
   <div class="panel stack"><h3>Посилання на додаток</h3>
     <div class="linkrow"><input readonly value="${esc(url)}" aria-label="Посилання на додаток"><button class="primary" data-act="copy" data-v="${esc(url)}">Копіювати посилання</button></div>
-    <p class="muted small">Передайте посилання або QR-код іншим інструкторам. Курсантам зручніше давати QR-код конкретного тесту: він одразу відкриває залік.</p></div></div>
+    <p class="muted small">Передайте посилання або QR-код іншим інструкторам. Курсантам зручніше давати QR-код конкретного тесту: він одразу відкриває залік.</p>
+    <h3>Ярлик на робочий стіл</h3><p class="muted small">Щоб відкривати додаток одним натисканням на комп'ютері або телефоні.</p><div><a class="btn" href="#yarlyk"><span aria-hidden="true">⤓</span> Скачати ярлик</a></div></div></div>
   </div>`;
+}
+
+/* ---------- ярлик на робочий стіл ---------- */
+let instEv=null,instDone=false;
+function standalone(){return matchMedia("(display-mode: standalone)").matches||navigator.standalone===true}
+const appUrl=()=>location.protocol==="file:"?"https://yuriygrom357357-tech.github.io/zalik/":location.origin+location.pathname;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();instEv=e});
+window.addEventListener("appinstalled",()=>{instEv=null;instDone=true;toast("Ярлик встановлено");if(location.hash==="#yarlyk")vInst()});
+if(location.protocol==="https:"&&"serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+function device(){const u=navigator.userAgent;
+  const os=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?"ios":/Android/.test(u)?"android":/Windows/.test(u)?"win":/Macintosh/.test(u)?"mac":"pc";
+  return {os,can:"BeforeInstallPromptEvent" in window,safari:os==="mac"&&/Safari/.test(u)&&!/Chrome|Chromium|Edg/.test(u)}}
+const OSN={ios:"iPhone або iPad",android:"телефон Android",win:"комп'ютер Windows",mac:"комп'ютер Mac",pc:"комп'ютер"};
+const ol=a=>`<ol class="steps">${a.map(x=>`<li>${x}</li>`).join("")}</ol>`;
+const WHERE={win:"Значок «ЗАЛІК» з'явиться на робочому столі та в меню «Пуск». Edge після встановлення спитає, де створити ярлик: позначте робочий стіл.",
+  mac:"Значок «ЗАЛІК» з'явиться серед програм Mac, звідти його можна перетягнути в Dock.",
+  pc:"Значок «ЗАЛІК» з'явиться в меню програм, а на деяких комп'ютерах і на робочому столі.",
+  android:"Значок «ЗАЛІК» з'явиться на головному екрані або в списку програм. Зі списку його можна перетягнути на головний екран."};
+const MENU={pc:["У Chrome натисніть три крапки ⋮ вгорі праворуч.","Виберіть «Транслювати, зберегти й поділитися», потім «Установити цю сторінку як додаток…».","Натисніть «Установити». В Edge замість цього натисніть значок установлення праворуч в адресному рядку."],
+  android:["У Chrome натисніть три крапки ⋮ вгорі праворуч.","Виберіть «Додати на головний екран» або «Установити додаток».","Підтвердьте кнопкою «Установити» або «Додати»."]};
+const IOS=["Відкрийте цю сторінку в Safari. Якщо ви перейшли сюди з месенджера, скопіюйте посилання кнопкою нижче і вставте його в Safari.","Натисніть кнопку «Поширити»: квадрат зі стрілкою вгору. Якщо її не видно, спершу натисніть три крапки •••.","Прокрутіть список униз і виберіть «На початковий екран».","Натисніть «Додати» вгорі праворуч. Значок «ЗАЛІК» з'явиться на екрані телефона."];
+const fileSteps=k=>[`Натисніть «Скачати ярлик для ${k==="win"?"Windows":"Mac"}». Файл «ЗАЛІК» з'явиться в папці «Завантаження».`,"Якщо браузер попередить про файл, виберіть «Зберегти».","Відкрийте «Завантаження» і перетягніть файл на робочий стіл.","Двічі натисніть на нього, і «ЗАЛІК» відкриється у вашому браузері."];
+const copyRow=()=>`<div class="linkrow"><input readonly value="${esc(appUrl())}" aria-label="Посилання на додаток"><button data-act="copy" data-v="${esc(appUrl())}">Копіювати посилання</button></div>`;
+const fileBtn=(k,p)=>`<div><button class="${p?"primary big":""}" data-act="lnk" data-k="${k}"><span aria-hidden="true">⤓</span> Скачати ярлик для ${k==="win"?"Windows":"Mac"}</button></div>`;
+const fileNote=`<p class="muted small">Браузер не дозволяє сайту самому покласти файл на робочий стіл, тому один раз його треба перетягнути. Значок такого файлу може бути від браузера, а не з емблемою «ЗАЛІК».</p>`;
+function vInst(){
+  const d=device(),desk=d.os==="win"||d.os==="mac",men=d.os==="android"?MENU.android:MENU.pc,go1=d.os!=="mac";
+  const two=desk&&d.can,way=k=>two?`Спосіб ${k}. `:"";
+  const inst=!d.can?"":`<h3>${way(go1?1:2)}${d.os==="android"?"Встановити на телефон":"Встановити як програму"}</h3>
+    ${ol(["Натисніть «Встановити ярлик».","У вікні браузера, що з'явиться, підтвердьте встановлення.",WHERE[d.os]])}
+    <div><button class="${go1?"primary big":""}" data-act="inst"><span aria-hidden="true">⤓</span> Встановити ярлик</button></div>
+    <details id="instMan"><summary>Якщо вікно встановлення не з'явилося</summary>
+      <p id="instWhy" class="msg warn" hidden>Браузер поки не показує вікно встановлення. Так буває відразу після відкриття сторінки або якщо ярлик уже встановлено. Зробіть це через меню браузера:</p>${ol(men)}</details>`;
+  const file=!desk?"":`<h3>${way(go1?2:1)}Скачати файл-ярлик</h3>${ol(fileSteps(d.os))}${fileBtn(d.os,d.os==="mac"||!d.can)}${fileNote}`;
+  let me="";
+  if(standalone())me=`<div class="msg ok">Ви вже відкрили «ЗАЛІК» з ярлика. Більше нічого робити не треба.</div>`;
+  else if(d.os==="ios")me=ol(IOS)+copyRow()+`<p class="muted small">На iPhone та iPad ярлик додають лише так: кнопки, яка зробила б це сама, Apple не дозволяє. Інструкторе, під час першого відкриття з ярлика увійдіть у кабінет ще раз.</p>`;
+  else if(d.os==="android")me=d.can?inst:ol(["Відкрийте цю сторінку в Chrome. Скопіюйте посилання кнопкою нижче і вставте його там.",...MENU.android])+copyRow();
+  else if(d.os==="mac")me=file+inst+(d.safari?`<h3>Або додати в Dock</h3>${ol(["У Safari відкрийте меню «Файл» угорі екрана.","Виберіть «Додати в Dock» і натисніть «Додати»."])}`:"");
+  else me=inst+file||ol(["Відкрийте цю сторінку в Chrome або Edge.",...MENU.pc])+copyRow();
+  const pcOnly=`<p>Відкрийте «ЗАЛІК» на комп'ютері й натисніть «Ярлик» угорі сторінки. Там буде кнопка саме для цього комп'ютера та покрокова підказка.</p>`,phone=d.os==="ios"||d.os==="android";
+  const other=[["win","Комп'ютер Windows",phone?pcOnly:ol(["Відкрийте «ЗАЛІК» у Chrome або Edge.",...MENU.pc.slice(0,2),MENU.pc[2]+" "+"Значок з'явиться на робочому столі."])+`<p>Або скачайте файл-ярлик і перетягніть його на робочий стіл Windows.</p>`+fileBtn("win")],
+    ["mac","Комп'ютер Mac",phone?pcOnly:ol(fileSteps("mac"))+fileBtn("mac")],
+    ["android","Телефон Android",ol(["Відкрийте «ЗАЛІК» у Chrome на телефоні.",...MENU.android])],
+    ["ios","iPhone або iPad",ol(["Відкрийте «ЗАЛІК» у Safari на телефоні.",...IOS.slice(1)])]].filter(x=>x[0]!==d.os);
+  app.innerHTML=`<div class="stack inst">
+  <div><a href="#${D.session&&D.acct?"cab":""}">← ${D.session&&D.acct?"До кабінету":"На головну"}</a></div>
+  <div><h1>Ярлик на робочий стіл</h1><p class="muted">Ярлик відкриває «ЗАЛІК» одним натисканням. Додати його треба один раз: оновлення додатка з'являються в ньому самі, а тести й результати залишаються на місці.</p></div>
+  ${instDone?`<div class="msg ok" role="status">Ярлик встановлено. ${WHERE[d.os]||""}</div>`:""}
+  <div class="panel stack"><h2>Ваш пристрій: ${OSN[d.os]}</h2>${me}</div>
+  <div class="panel stack"><h2>Інші пристрої</h2><p class="muted">Інструкції, які можна показати колегам і курсантам.</p>
+    ${other.map(x=>`<details><summary>${x[1]}</summary>${x[2]}</details>`).join("")}</div>
+  </div>`;
+}
+async function doInstall(){
+  if(!instEv){$("#instWhy").hidden=false;const m=$("#instMan");m.open=true;m.scrollIntoView({block:"center"});return}
+  const ev=instEv;instEv=null;ev.prompt();const r=await ev.userChoice;
+  if(r&&r.outcome!=="accepted")toast("Встановлення скасовано");
+}
+function saveShortcut(k){
+  const u=appUrl(),ico=new URL("icons/zalik.ico",u).href;
+  const txt=k==="win"?`[InternetShortcut]\r\nURL=${u}\r\nIconFile=${ico}\r\nIconIndex=0\r\n`
+    :`<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">\n<plist version="1.0"><dict><key>URL</key><string>${esc(u)}</string></dict></plist>\n`;
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"application/octet-stream"}));a.download="ЗАЛІК."+(k==="win"?"url":"webloc");
+  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),10000);toast("Ярлик збережено в «Завантаження»");
 }
 
 /* ---------- курсант ---------- */
@@ -3082,6 +3164,8 @@ document.addEventListener("click",e=>{
   if(act==="reload")render();
   if(act==="resend"&&run){run.sending=false;finishCloud(D.tests[run.code],run.auto);return}
   if(act==="copy")copy(b.dataset.v);
+  if(act==="inst")doInstall();
+  if(act==="lnk")saveShortcut(b.dataset.k);
   if(act==="new"){b.disabled=true;freeCode().then(code=>{draft={code,isNew:true,title:"",topic:"",minutes:10,attempts:1,shuffleQ:true,shuffleO:true,scale:{a:90,b:75,c:60},open:true,created:Date.now(),questions:[blankQ()]};go("edit-"+code)},()=>{b.disabled=false;toast("Немає зв'язку з сервером")});return}
   if(act==="dup"){b.disabled=true;(async()=>{const code=await freeCode();const t=JSON.parse(JSON.stringify(D.tests[c]));t.code=code;t.title=t.title.replace(/^Приклад: /,"")+" (копія)";t.created=Date.now();delete t.example;delete t.remote;t.questions.forEach(q=>q.id=uid());if(CLOUD){await cloudSaveTest(t);counts[code]=0;loaded[code]=true}D.tests[code]=t;save();toast("Копію створено");vCab()})().catch(()=>{b.disabled=false;toast("Не вдалося створити копію. Перевірте інтернет.")});return}
   if(act==="del"){if(delArm!==c){delArm=c;b.textContent="Точно видалити?";b.classList.add("primary");setTimeout(()=>{if(delArm===c){delArm=null;if(document.body.contains(b)){b.textContent="Видалити";b.classList.remove("primary")}}},4000);return}
